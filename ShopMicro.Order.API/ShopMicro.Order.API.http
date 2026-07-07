@@ -1,0 +1,6 @@
+@ShopMicro.Order.API_HostAddress = http://localhost:5258
+
+GET {{ShopMicro.Order.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

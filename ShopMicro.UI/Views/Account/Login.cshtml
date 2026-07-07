@@ -1,0 +1,29 @@
+﻿@model ShopMicro.UI.Models.AuthModels.LoginViewModel
+@{
+    ViewData["Title"] = "Giriş Yap";
+    Layout = "_Layout";
+}
+
+<div class="form-card">
+    <div class="tabs">
+        <a asp-action="Login" class="tab active">Giriş Yap</a>
+        <a asp-action="Register" class="tab">Kayıt Ol</a>
+    </div>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-error">@ViewBag.Error</div>
+    }
+
+    <form asp-action="Login" method="post">
+        <div class="form-group">
+            <label>Email</label>
+            <input asp-for="Email" type="email" placeholder="email@ornek.com" />
+        </div>
+        <div class="form-group">
+            <label>Şifre</label>
+            <input asp-for="Password" type="password" placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn btn-primary">Giriş Yap</button>
+    </form>
+</div>

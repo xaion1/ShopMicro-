@@ -1,0 +1,44 @@
+﻿@model List<ShopMicro.UI.Models.ProductModels.ProductViewModel>
+@{
+    ViewData["Title"] = "Ürünler";
+    Layout = "_Layout";
+    var categories = ViewBag.Categories as List<ShopMicro.UI.Models.ProductModels.CategoryViewModel>;
+    int? selectedId = ViewBag.SelectedCategoryId;
+}
+
+<div class="filters">
+    <a asp-action="Index" class="filter-btn @(selectedId == null ? "active" : "")">Tümü</a>
+    @foreach (var cat in categories ?? new())
+    {
+        <a asp-action="Index" asp-route-categoryId="@cat.Id"
+           class="filter-btn @(selectedId == cat.Id ? "active" : "")">@cat.Name</a>
+    }
+</div>
+
+<div class="products-grid">
+    @foreach (var p in Model)
+    {
+        <div class="product-card">
+            <img src="@p.ImageUrl" alt="@p.Name" />
+            <div class="card-body">
+                <div class="category">@p.CategoryName</div>
+                <h3>@p.Name</h3>
+                <p style="font-size:0.85rem;color:#666;margin-bottom:0.6rem">@p.Description</p>
+                <div class="price">₺@p.Price.ToString("N2")</div>
+                <div class="stock">
+                    @(p.Stock > 0 ? $"Stokta: {p.Stock}" : "❌ Stokta yok")
+                </div>
+                <form asp-controller="Cart" asp-action="Add" method="post">
+                    <input type="hidden" name="ProductId" value="@p.Id" />
+                    <input type="hidden" name="ProductName" value="@p.Name" />
+                    <input type="hidden" name="ProductPrice" value="@p.Price" />
+                    <input type="hidden" name="ProductImageUrl" value="@p.ImageUrl" />
+                    <input type="hidden" name="Quantity" value="1" />
+                    <button type="submit" class="btn btn-primary" @(p.Stock == 0 ? "disabled" : "")>
+                        Sepete Ekle
+                    </button>
+                </form>
+            </div>
+        </div>
+    }
+</div>

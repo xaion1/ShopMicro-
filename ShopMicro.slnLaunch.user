@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ShopMicro.Identity.API\\ShopMicro.Identity.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShopMicro.Product.API\\ShopMicro.Product.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShopMicro.Cart.API\\ShopMicro.Cart.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShopMicro.Order.API\\ShopMicro.Order.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShopMicro.Gateway\\ShopMicro.Gateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShopMicro.UI\\ShopMicro.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

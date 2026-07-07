@@ -1,0 +1,54 @@
+﻿@model List<ShopMicro.UI.Models.OrderModels.OrderViewModel>
+@{
+    ViewData["Title"] = "Siparişlerim";
+    Layout = "_Layout";
+
+    var statusMap = new Dictionary<string, string>
+    {
+        { "Pending", "⏳ Beklemede" },
+        { "Confirmed", "✅ Onaylandı" },
+        { "Shipped", "🚚 Kargoda" },
+        { "Delivered", "📦 Teslim Edildi" },
+        { "Cancelled", "❌ İptal Edildi" }
+    };
+}
+
+<h2 style="margin-bottom:1.5rem">📋 Siparişlerim</h2>
+
+@if (Model.Count == 0)
+{
+    <div class="loader">Henüz siparişiniz yok.</div>
+}
+else
+{
+    @foreach (var o in Model)
+    {
+        <div class="product-card" style="margin-bottom:1rem;border-radius:12px;overflow:hidden">
+            <div style="padding:1.2rem">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+                    <div>
+                        <strong>Sipariş #@o.Id</strong>
+                        <div style="font-size:0.85rem;color:#888;margin-top:2px">
+                            @o.OrderDate.ToString("dd.MM.yyyy")
+                        </div>
+                    </div>
+                    <span style="background:#f0f0f0;padding:4px 12px;border-radius:20px;font-size:0.85rem">
+                        @(statusMap.ContainsKey(o.Status) ? statusMap[o.Status] : o.Status)
+                    </span>
+                </div>
+                @foreach (var item in o.Items)
+                {
+                    <div style="display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid #f0f0f0;font-size:0.9rem">
+                        <span>@item.ProductName × @item.Quantity</span>
+                        <span>₺@item.TotalPrice.ToString("N2")</span>
+                    </div>
+                }
+                <div style="display:flex;justify-content:space-between;margin-top:1rem;font-weight:700">
+                    <span>Toplam</span>
+                    <span style="color:#e94560">₺@o.TotalAmount.ToString("N2")</span>
+                </div>
+                <div style="font-size:0.85rem;color:#888;margin-top:0.5rem">📍 @o.ShippingAddress</div>
+            </div>
+        </div>
+    }
+}

@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ShopMicro</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+
+    <header class="navbar">
+        <a asp-controller="Home" asp-action="Index" class="logo">ShopMicro</a>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Ürünler</a>
+            <a asp-controller="Cart" asp-action="Index">🛒 Sepetim</a>
+            <a asp-controller="Order" asp-action="Index">Siparişlerim</a>
+
+            @if (Context.Request.Cookies["jwt_token"] != null)
+            {
+                <span>👤 @Context.Request.Cookies["user_name"]</span>
+                <a asp-controller="Account" asp-action="Logout">Çıkış</a>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login">Giriş Yap</a>
+            }
+        </nav>
+    </header>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+</body>
+</html>

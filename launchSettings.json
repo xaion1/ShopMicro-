@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "Docker Compose": {
+      "commandName": "DockerCompose",
+      "commandVersion": "1.0",
+      "serviceActions": {
+        "shopmicro.cart.api": "NoAction",
+        "shopmicro.gateway": "NoAction",
+        "shopmicro.identity.api": "NoAction",
+        "shopmicro.order.api": "NoAction",
+        "shopmicro.product.api": "NoAction",
+        "shopmicro.ui": "StartDebugging"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+﻿@model ShopMicro.UI.Models.AuthModels.RegisterViewModel
+@{
+    ViewData["Title"] = "Kayıt Ol";
+    Layout = "_Layout";
+}
+
+<div class="form-card">
+    <div class="tabs">
+        <a asp-action="Login" class="tab">Giriş Yap</a>
+        <a asp-action="Register" class="tab active">Kayıt Ol</a>
+    </div>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-error">@ViewBag.Error</div>
+    }
+
+    <form asp-action="Register" method="post">
+        <div class="form-group">
+            <label>Ad Soyad</label>
+            <input asp-for="FullName" type="text" placeholder="Ad Soyad" />
+        </div>
+        <div class="form-group">
+            <label>Email</label>
+            <input asp-for="Email" type="email" placeholder="email@ornek.com" />
+        </div>
+        <div class="form-group">
+            <label>Şifre</label>
+            <input asp-for="Password" type="password" placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn btn-primary">Kayıt Ol</button>
+    </form>
+</div>

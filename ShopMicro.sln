@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.Identity.API", "ShopMicro.Identity.API\ShopMicro.Identity.API.csproj", "{EC179962-9445-4856-BE0E-7381A9A6A5A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.Product.API", "ShopMicro.Product.API\ShopMicro.Product.API.csproj", "{A40E4B0E-57AD-419C-8177-6B579457C8FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.Cart.API", "ShopMicro.Cart.API\ShopMicro.Cart.API.csproj", "{E49CB8D1-CCDE-42E9-8103-3580CA0A1B1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.Order.API", "ShopMicro.Order.API\ShopMicro.Order.API.csproj", "{B3B41C30-8091-4EB9-B66F-2B4B2C2DB5E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.Gateway", "ShopMicro.Gateway\ShopMicro.Gateway.csproj", "{FAB97FC6-47D6-4E10-90EB-503F2726631D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopMicro.UI", "ShopMicro.UI\ShopMicro.UI.csproj", "{8332B2C5-3A09-4DC2-AEF0-1DD8075439F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC179962-9445-4856-BE0E-7381A9A6A5A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC179962-9445-4856-BE0E-7381A9A6A5A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC179962-9445-4856-BE0E-7381A9A6A5A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC179962-9445-4856-BE0E-7381A9A6A5A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A40E4B0E-57AD-419C-8177-6B579457C8FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A40E4B0E-57AD-419C-8177-6B579457C8FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A40E4B0E-57AD-419C-8177-6B579457C8FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A40E4B0E-57AD-419C-8177-6B579457C8FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E49CB8D1-CCDE-42E9-8103-3580CA0A1B1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E49CB8D1-CCDE-42E9-8103-3580CA0A1B1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E49CB8D1-CCDE-42E9-8103-3580CA0A1B1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E49CB8D1-CCDE-42E9-8103-3580CA0A1B1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3B41C30-8091-4EB9-B66F-2B4B2C2DB5E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3B41C30-8091-4EB9-B66F-2B4B2C2DB5E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3B41C30-8091-4EB9-B66F-2B4B2C2DB5E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3B41C30-8091-4EB9-B66F-2B4B2C2DB5E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAB97FC6-47D6-4E10-90EB-503F2726631D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAB97FC6-47D6-4E10-90EB-503F2726631D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAB97FC6-47D6-4E10-90EB-503F2726631D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAB97FC6-47D6-4E10-90EB-503F2726631D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8332B2C5-3A09-4DC2-AEF0-1DD8075439F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8332B2C5-3A09-4DC2-AEF0-1DD8075439F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8332B2C5-3A09-4DC2-AEF0-1DD8075439F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8332B2C5-3A09-4DC2-AEF0-1DD8075439F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FDB3442D-99E1-48BE-A774-EE84BE632035}
+	EndGlobalSection
+EndGlobal
